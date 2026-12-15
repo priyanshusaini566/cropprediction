@@ -47,7 +47,7 @@ An intelligent, machine learning–powered crop recommendation web application t
 * **High Accuracy Predictions**: 99.32% model accuracy using Random Forest Classifier
 * **Real-time Recommendations**: Get instant crop suggestions with confidence scores
 * **Top 6 Crop Analysis**: Displays the best 6 crops ranked by suitability
-* **Interactive UI**: User-friendly web interface with visual confidence indicators
+* **Interactive UI**: User-friendly web interface with confidence indicators
 
 ---
 
