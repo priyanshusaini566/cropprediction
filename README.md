@@ -22,7 +22,7 @@
 
 #### ☁️ Live Application: [https://crop-recommendation-model-huew.onrender.com](https://crop-recommendation-model-huew.onrender.com)
 
-An intelligent, machine learning–powered crop recommendation web application that suggests the most suitable crops to grow based on soil nutrients and environmental conditions. The system analyzes NPK values, temperature, humidity, pH, and rainfall, then predicts the Top-6 best crops with confidence scores using a trained Random Forest classifier.
+An intelligent, machine learning–powered crop recommendation web application that suggests the most suitable crops to grow based on soil nutrients and environmental conditions. The system analyzes NPK values, temperature, humidity, pH, and rainfall, then predicts the Top-6 best crops with confidence scores using a Random Forest classifier.
 
 ## 📑 Table of Contents
 
